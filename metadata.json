@@ -1,0 +1,6 @@
+{
+  "name": "Micro Trips",
+  "description": "An elegant mini-trip micro-booking platform for spontaneous getaways with rich itineraries, interactive maps, wishlists, and booking confirmation flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
